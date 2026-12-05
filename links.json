@@ -1,0 +1,281 @@
+{
+  "updated": "2026-12-06T09:26:09+11:00",
+  "groups": [
+    {
+      "id": "money",
+      "name": "Money & trading"
+    },
+    {
+      "id": "home",
+      "name": "Home & family"
+    },
+    {
+      "id": "health",
+      "name": "Health"
+    },
+    {
+      "id": "travel",
+      "name": "Travel & holidays"
+    },
+    {
+      "id": "research",
+      "name": "Research & reading"
+    }
+  ],
+  "items": [
+    {
+      "id": "trade-tracker",
+      "group": "money",
+      "name": "Trade Optimiser FY27 Tracker",
+      "desc": "Trades, dashboard and open positions",
+      "bot": "Trade Optimiser",
+      "type": "Google Sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1uFTv-1CLLoxxgrzWsMSZykpe967YRPtB30K4YR4XKak/edit?usp=drivesdk",
+      "match": "Drive: name 'Trade Optimiser FY27 Tracker'"
+    },
+    {
+      "id": "net-wealth",
+      "group": "money",
+      "name": "Net Wealth Tracker",
+      "desc": "Net worth and monthly change",
+      "bot": "FIRE tracker",
+      "type": "Google Sheet",
+      "url": "https://docs.google.com/spreadsheets/d/10O5BB95T6FHPtXi9uFDR0mOTZj_hEwJU/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
+      "match": "Drive: name 'Net Wealth Tracker'"
+    },
+    {
+      "id": "fire-doc",
+      "group": "money",
+      "name": "FIRE 55 – December 2026 (provisional, 5 Dec)",
+      "desc": "Latest FIRE 55 plan vs actual report",
+      "bot": "FIRE tracker",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/135HAtSWrUTXDSUUwnXZaicHCkvAd3El_Tm9PxAtV90Y/edit?usp=drivesdk",
+      "match": "Drive: newest Google Doc named 'FIRE 55 –' in folder FIRE 55"
+    },
+    {
+      "id": "fire-pdf",
+      "group": "money",
+      "name": "FIRE 55 – December 2026 (provisional, 5 Dec) PDF",
+      "desc": "Same report as a PDF",
+      "bot": "FIRE tracker",
+      "type": "PDF",
+      "url": "https://drive.google.com/file/d/1aLZMr8Q8qlefZDDkjpIUXTqi-JdMpqEy/view?usp=drivesdk",
+      "match": "Drive: newest PDF named 'FIRE 55 –' in folder FIRE 55"
+    },
+    {
+      "id": "fire-folder",
+      "group": "money",
+      "name": "FIRE 55 folder",
+      "desc": "All FIRE reports, older months too",
+      "bot": "FIRE tracker",
+      "type": "Folder",
+      "url": "https://drive.google.com/drive/folders/1Z85WdLqf21bclFnpTu-OExRznTNHMxkT"
+    },
+    {
+      "id": "spending",
+      "group": "money",
+      "name": "November 2026 Monthly Spending Report",
+      "desc": "Where the month's money went",
+      "bot": "FIRE tracker",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/10ZkZvJ_8pLmdxlTCch1JhAUMRkJIQuv3cjvDmEnZGZg/edit?usp=drivesdk",
+      "match": "Drive: newest Google Doc named 'Monthly Spending Report'"
+    },
+    {
+      "id": "robotaxi",
+      "group": "money",
+      "name": "Robotaxi Tracker",
+      "desc": "Waymo vs Tesla and other robotaxi players",
+      "bot": "Fin Analyst",
+      "type": "Website",
+      "url": "https://elgdoggo.github.io/robotaxi-tracker/"
+    },
+    {
+      "id": "trade-folder",
+      "group": "money",
+      "name": "Trade Optimiser folder",
+      "desc": "Contract notes and weekly statements",
+      "bot": "Trade Optimiser",
+      "type": "Folder",
+      "url": "https://drive.google.com/drive/folders/1NJUyoazFrsnR2dR93HCavQHcV4mZhy_z"
+    },
+    {
+      "id": "holiday-jobs",
+      "group": "home",
+      "name": "Holiday jobs",
+      "desc": "Jobs to do over the Christmas break",
+      "bot": "Secretary Sam",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/68eb62c9-a324-4fbd-84e5-d2bbb190a897",
+      "match": "ListCanvases: title 'Holiday jobs'"
+    },
+    {
+      "id": "solar-ev",
+      "group": "home",
+      "name": "Solar & EV Payback Tracker",
+      "desc": "Solar, Powerwall and Tesla payback",
+      "bot": "FIRE tracker",
+      "type": "Google Sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1xw3siMaBxgIZL8CuKPuOSDKJw4MhKkTV/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
+      "match": "Drive: newest 'Solar & EV Payback Tracker'"
+    },
+    {
+      "id": "summer-cal",
+      "group": "home",
+      "name": "Andy's summer calendar: Dec 2026 – Feb 2027",
+      "desc": "Summer at a glance",
+      "bot": "Secretary Sam",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/c81a96ff-1946-49ec-b594-0ec1b7a7d815",
+      "match": "ListCanvases: title contains 'summer calendar'"
+    },
+    {
+      "id": "health-app",
+      "group": "health",
+      "name": "Health Metrics app",
+      "desc": "Garmin, Withings and MyWhoosh charts (asks for passphrase)",
+      "bot": "Health Synchroniser",
+      "type": "Website",
+      "url": "https://hs-dash-cdbe3434.pages.dev"
+    },
+    {
+      "id": "health-sheet",
+      "group": "health",
+      "name": "Andy Health Metrics.xlsx",
+      "desc": "Older spreadsheet version (Oct 2026)",
+      "bot": "Health Synchroniser",
+      "type": "Google Sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1c-MXkEG-1NBGSun13s7JgM6Pimg0mkAq/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
+      "match": "Drive: name 'Andy Health Metrics'"
+    },
+    {
+      "id": "quests-overview",
+      "group": "travel",
+      "name": "All Quests overview (Dec 2026 – Feb 2027) v10",
+      "desc": "Start here for the summer trips",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1yyz48Pr5A1LQsVjzD9q49zkJEjWXAHZIAc_tEkvOJyE/edit?usp=drivesdk",
+      "match": "Drive: newest 'All Quests overview'"
+    },
+    {
+      "id": "dune",
+      "group": "travel",
+      "name": "Dune Odyssey Quest (Jan 2027) v19",
+      "desc": "Melbourne and the coast road trip",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1NJkhRVDywbw32l_ZtnX_-VES_VRj1ToX6vs18l-wS_w/edit?usp=drivesdk",
+      "match": "Drive: newest 'Dune Odyssey Quest (Jan 2027)'"
+    },
+    {
+      "id": "adelaide",
+      "group": "travel",
+      "name": "Adelaide Quest (v13, Andy + Xavier, all booked)",
+      "desc": "Adelaide trip plan",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1OTxLPzSOW8scq4kmBJiA4Ia_covUbuD707LjAFHLRVU/edit?usp=drivesdk",
+      "match": "Drive: newest 'Adelaide Quest'"
+    },
+    {
+      "id": "hunter",
+      "group": "travel",
+      "name": "Upper Hunter Mini Quest (Jan 2027) v12",
+      "desc": "Upper Hunter mini trip",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/12aWQ1GxZINez7JQLGkZ6VV7ZPm49jASjw92Lbo-HvvU/edit?usp=drivesdk",
+      "match": "Drive: newest 'Upper Hunter Mini Quest'"
+    },
+    {
+      "id": "mini-quests",
+      "group": "travel",
+      "name": "Summer Mini Quests 2026-27 (v15)",
+      "desc": "All the mini quests in one file",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1-yNdTTPv4K6_qdlFgWxE1mzS3JfG3g4D/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
+      "match": "Drive: newest 'Summer Mini Quests'"
+    },
+    {
+      "id": "leah-kids",
+      "group": "travel",
+      "name": "Leah & Kids Mini Quests (6–12 Jan 2027) v2",
+      "desc": "Leah and the kids' week",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1ACyNGNdPc2I6eNGtW5hIVSLdwrrGGjcmCye4RoQ4Gk4/edit?usp=drivesdk",
+      "match": "Drive: newest 'Leah & Kids Mini Quests'"
+    },
+    {
+      "id": "bookings",
+      "group": "travel",
+      "name": "Bookings index",
+      "desc": "Every booking with confirmation numbers",
+      "bot": "Quest Builder",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1jq_KQl-tW4MYRmrdvTVly9frzE_65LWBI1hqwdJ9feA/edit?usp=drivesdk",
+      "match": "Drive: name 'Bookings index'"
+    },
+    {
+      "id": "adelaide-map",
+      "group": "travel",
+      "name": "Adelaide Quest map",
+      "desc": "Route map",
+      "bot": "Quest Builder",
+      "type": "Map",
+      "url": "https://www.google.com/maps/d/edit?mid=1GX7kfLb684MHQramkFqIx82esmlgOO8"
+    },
+    {
+      "id": "dune-map",
+      "group": "travel",
+      "name": "Dune Quest map",
+      "desc": "Route map",
+      "bot": "Quest Builder",
+      "type": "Map",
+      "url": "https://www.google.com/maps/d/edit?mid=1hfqurtPWvJ3F4ztrXKpJI-zmONRylxo"
+    },
+    {
+      "id": "quantum",
+      "group": "research",
+      "name": "Quantum computers and encryption: a plain-English guide",
+      "desc": "What quantum means for today's encryption",
+      "bot": "Fin Analyst",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/6f68041c-ad69-4a7b-a4cd-88fe72f72c36",
+      "match": "ListCanvases: title contains 'Quantum'"
+    },
+    {
+      "id": "nasdaq",
+      "group": "research",
+      "name": "Nasdaq plunge rebound study",
+      "desc": "How the Nasdaq has rebounded after plunges",
+      "bot": "Fin Analyst",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/360f33d1-6b2e-405f-a3be-5b0f4c0d35c5",
+      "match": "ListCanvases: title 'Nasdaq plunge rebound study'"
+    },
+    {
+      "id": "starlink",
+      "group": "research",
+      "name": "Buy or rent a Starlink Mini",
+      "desc": "Starlink Mini buy vs rent report",
+      "bot": "FIRE tracker",
+      "type": "PDF",
+      "url": "https://drive.google.com/file/d/1miVSM08dooW_LQxLZXdb5alT4PK2PO1R/view?usp=drivesdk",
+      "match": "Drive: name 'Starlink Mini' in folder FIRE 55"
+    },
+    {
+      "id": "parramatta",
+      "group": "research",
+      "name": "Parramatta commute: four options",
+      "desc": "Commute comparison",
+      "bot": "FIRE tracker",
+      "type": "Doc",
+      "url": "https://docs.google.com/document/d/1DrSV3birlimQfJE9RGmm9KP2-glxcbDmJA54FSGi-2M/edit?usp=drivesdk",
+      "match": "Drive: name 'Parramatta commute'"
+    }
+  ]
+}

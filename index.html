@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Bot Hub</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Bot Hub">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#0f172a;--sub:#5b6577;--line:#e3e6ec;--accent:#2563eb}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1020;--card:#151b2e;--text:#f1f5f9;--sub:#9aa5b8;--line:#232b42;--accent:#60a5fa}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+padding:env(safe-area-inset-top) env(safe-area-inset-right) calc(24px + env(safe-area-inset-bottom)) env(safe-area-inset-left)}
+main{max-width:720px;margin:0 auto;padding:0 16px}
+header{padding:24px 0 8px}
+h1{margin:0;font-size:28px;letter-spacing:-.02em}
+#updated{margin:4px 0 0;color:var(--sub);font-size:13px}
+#q{width:100%;margin:14px 0 4px;padding:14px 16px;font-size:16px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--text)}
+h2{font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--sub);margin:28px 4px 10px}
+.list{display:flex;flex-direction:column;gap:10px}
+a.item{display:block;min-height:64px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a.item:active{transform:scale(.99);border-color:var(--accent)}
+.row{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.name{font-weight:600;font-size:17px}
+.desc{color:var(--sub);font-size:14px;margin-top:2px}
+.meta{color:var(--sub);font-size:12px;margin-top:6px}
+.badge{flex:none;font-size:11px;font-weight:600;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--accent);white-space:nowrap}
+#msg{color:var(--sub);text-align:center;padding:30px 0}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Bot Hub</h1>
+    <p id="updated">Loading…</p>
+    <input id="q" type="search" placeholder="Search" autocomplete="off" aria-label="Search">
+  </header>
+  <div id="content"></div>
+  <div id="msg" hidden></div>
+</main>
+<script>
+(function(){
+  var content=document.getElementById("content"),msg=document.getElementById("msg"),
+      updated=document.getElementById("updated"),q=document.getElementById("q"),data=null;
+
+  function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e;}
+
+  function render(){
+    var term=q.value.trim().toLowerCase();
+    content.textContent="";
+    var shown=0;
+    data.groups.forEach(function(g){
+      var items=data.items.filter(function(i){
+        if(i.group!==g.id)return false;
+        return !term||(i.name+" "+i.desc+" "+i.bot+" "+i.type).toLowerCase().indexOf(term)>-1;
+      });
+      if(!items.length)return;
+      shown+=items.length;
+      content.appendChild(el("h2",null,g.name));
+      var list=el("div","list");
+      items.forEach(function(i){
+        var a=el("a","item");
+        a.href=i.url;a.target="_blank";a.rel="noopener";
+        var row=el("div","row");
+        row.appendChild(el("div","name",i.name));
+        row.appendChild(el("span","badge",i.type));
+        a.appendChild(row);
+        if(i.desc)a.appendChild(el("div","desc",i.desc));
+        a.appendChild(el("div","meta","Made by "+i.bot));
+        list.appendChild(a);
+      });
+      content.appendChild(list);
+    });
+    msg.hidden=shown>0;
+    if(!shown)msg.textContent="Nothing matches.";
+  }
+
+  function fmt(iso){
+    try{
+      return new Intl.DateTimeFormat("en-AU",{timeZone:"Australia/Sydney",weekday:"short",day:"numeric",month:"short",year:"numeric",hour:"numeric",minute:"2-digit",hour12:true}).format(new Date(iso))+" Sydney time";
+    }catch(e){return iso;}
+  }
+
+  fetch("links.json?t="+Date.now(),{cache:"no-store"})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(d){
+      data=d;
+      updated.textContent="Last checked "+fmt(d.updated);
+      render();
+      q.addEventListener("input",render);
+    })
+    .catch(function(){
+      updated.textContent="";
+      msg.hidden=false;msg.textContent="Couldn't load the links. Check your connection and reopen.";
+    });
+
+  if("serviceWorker" in navigator){
+    window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){});});
+  }
+})();
+</script>
+</body>
+</html>
