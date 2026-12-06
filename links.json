@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T09:26:09+11:00",
+  "updated": "2026-12-06T19:11:23+11:00",
   "groups": [
     {
       "id": "money",
@@ -152,11 +152,11 @@
     {
       "id": "quests-overview",
       "group": "travel",
-      "name": "All Quests overview (Dec 2026 – Feb 2027) v10",
+      "name": "All Quests overview (Dec 2026 – Feb 2027) v11",
       "desc": "Start here for the summer trips",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1yyz48Pr5A1LQsVjzD9q49zkJEjWXAHZIAc_tEkvOJyE/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1EUfPFMe49uyD-3emn-X0JUDyt0Bc3IWsL_3prMxZ6BU/edit?usp=drivesdk",
       "match": "Drive: newest 'All Quests overview'"
     },
     {
@@ -192,11 +192,11 @@
     {
       "id": "mini-quests",
       "group": "travel",
-      "name": "Summer Mini Quests 2026-27 (v15)",
+      "name": "Summer Mini Quests 2026-27 (v16)",
       "desc": "All the mini quests in one file",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1-yNdTTPv4K6_qdlFgWxE1mzS3JfG3g4D/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
+      "url": "https://docs.google.com/document/d/1S-gAfUNi9b2CkfPs-S0WZiyIH0lwBNbm/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
       "match": "Drive: newest 'Summer Mini Quests'"
     },
     {
@@ -216,7 +216,7 @@
       "desc": "Every booking with confirmation numbers",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1jq_KQl-tW4MYRmrdvTVly9frzE_65LWBI1hqwdJ9feA/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1nOwzfNErUp6UwYyJ_Yrj2UPhjA6siFgUzYGi-kyMBfQ/edit?usp=drivesdk",
       "match": "Drive: name 'Bookings index'"
     },
     {
