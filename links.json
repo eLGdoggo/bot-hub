@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T19:11:23+11:00",
+  "updated": "2026-12-07T19:16:20+11:00",
   "groups": [
     {
       "id": "money",
@@ -101,6 +101,16 @@
       "url": "https://drive.google.com/drive/folders/1NJUyoazFrsnR2dR93HCavQHcV4mZhy_z"
     },
     {
+      "id": "robotaxi-opportunity-tesla-forecast-to-2",
+      "group": "money",
+      "name": "Robotaxi opportunity: Tesla forecast to 2036",
+      "desc": "Library page",
+      "bot": "Fin Analyst",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/71347cf9-ec95-4340-b0eb-e3573c33a73d",
+      "match": "ListCanvases: title 'Robotaxi opportunity: Tesla forecast to 2036'"
+    },
+    {
       "id": "holiday-jobs",
       "group": "home",
       "name": "Holiday jobs",
@@ -156,17 +166,17 @@
       "desc": "Start here for the summer trips",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1EUfPFMe49uyD-3emn-X0JUDyt0Bc3IWsL_3prMxZ6BU/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1UGWzdGVhGxr9k3sJQOPFv-FmS_GllYkJ3tIWrUh1t_Q/edit?usp=drivesdk",
       "match": "Drive: newest 'All Quests overview'"
     },
     {
       "id": "dune",
       "group": "travel",
-      "name": "Dune Odyssey Quest (Jan 2027) v19",
+      "name": "Dune Odyssey Quest (Jan 2027) v20",
       "desc": "Melbourne and the coast road trip",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1NJkhRVDywbw32l_ZtnX_-VES_VRj1ToX6vs18l-wS_w/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1vRf4gHZ8nBlRkYPZ1MVxScjxQcKmnmau3BxBDCbtMXA/edit?usp=drivesdk",
       "match": "Drive: newest 'Dune Odyssey Quest (Jan 2027)'"
     },
     {
