@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T19:16:20+11:00",
+  "updated": "2026-12-08T19:08:03+11:00",
   "groups": [
     {
       "id": "money",
@@ -162,61 +162,61 @@
     {
       "id": "quests-overview",
       "group": "travel",
-      "name": "All Quests overview (Dec 2026 – Feb 2027) v11",
+      "name": "All Quests overview (Dec 2026 – Feb 2027) v12",
       "desc": "Start here for the summer trips",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1UGWzdGVhGxr9k3sJQOPFv-FmS_GllYkJ3tIWrUh1t_Q/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1BlGseVHsH5oggRqi3OUa9X4G13NqZ79ctQnjDR0Otrc/edit?usp=drivesdk",
       "match": "Drive: newest 'All Quests overview'"
     },
     {
       "id": "dune",
       "group": "travel",
-      "name": "Dune Odyssey Quest (Jan 2027) v20",
+      "name": "Dune Odyssey Quest (Jan 2027) v21",
       "desc": "Melbourne and the coast road trip",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1vRf4gHZ8nBlRkYPZ1MVxScjxQcKmnmau3BxBDCbtMXA/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/10c5mMg9kKiPKwcg9h8xFs3dkd3n7khV0LQVqfgr6sEk/edit?usp=drivesdk",
       "match": "Drive: newest 'Dune Odyssey Quest (Jan 2027)'"
     },
     {
       "id": "adelaide",
       "group": "travel",
-      "name": "Adelaide Quest (v13, Andy + Xavier, all booked)",
+      "name": "Adelaide Quest (v14 - Andy + Xavier, all booked)",
       "desc": "Adelaide trip plan",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1OTxLPzSOW8scq4kmBJiA4Ia_covUbuD707LjAFHLRVU/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1cqXdsTQVwZQYksNhVFjIj0DDuRm1_y88iXrhIdvkvd8/edit?usp=drivesdk",
       "match": "Drive: newest 'Adelaide Quest'"
     },
     {
       "id": "hunter",
       "group": "travel",
-      "name": "Upper Hunter Mini Quest (Jan 2027) v12",
+      "name": "Upper Hunter Mini Quest (Jan 2027) v13",
       "desc": "Upper Hunter mini trip",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/12aWQ1GxZINez7JQLGkZ6VV7ZPm49jASjw92Lbo-HvvU/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1i9AJPdfQt-S35TsqGzVWLoQG-154SMzfwyy8dAAJtp0/edit?usp=drivesdk",
       "match": "Drive: newest 'Upper Hunter Mini Quest'"
     },
     {
       "id": "mini-quests",
       "group": "travel",
-      "name": "Summer Mini Quests 2026-27 (v16)",
+      "name": "Summer Mini Quests 2026-27 (v17)",
       "desc": "All the mini quests in one file",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1S-gAfUNi9b2CkfPs-S0WZiyIH0lwBNbm/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
+      "url": "https://docs.google.com/document/d/1sEYehPfdHpwDus2g6pATWNqZrmQzCNJx/edit?usp=drivesdk&ouid=116215965179312292612&rtpof=true&sd=true",
       "match": "Drive: newest 'Summer Mini Quests'"
     },
     {
       "id": "leah-kids",
       "group": "travel",
-      "name": "Leah & Kids Mini Quests (6–12 Jan 2027) v2",
+      "name": "Leah & Kids Mini Quests (6–12 Jan 2027) v3",
       "desc": "Leah and the kids' week",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1ACyNGNdPc2I6eNGtW5hIVSLdwrrGGjcmCye4RoQ4Gk4/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1omIQSnrwGj9t_KnLIaxwLD16gPuJvHAR3tX5MJxz7nU/edit?usp=drivesdk",
       "match": "Drive: newest 'Leah & Kids Mini Quests'"
     },
     {
