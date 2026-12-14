@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T19:08:03+11:00",
+  "updated": "2026-12-14T19:08:42+11:00",
   "groups": [
     {
       "id": "money",
@@ -286,6 +286,16 @@
       "type": "Doc",
       "url": "https://docs.google.com/document/d/1DrSV3birlimQfJE9RGmm9KP2-glxcbDmJA54FSGi-2M/edit?usp=drivesdk",
       "match": "Drive: name 'Parramatta commute'"
+    },
+    {
+      "id": "the-winthorpe-chronicles",
+      "group": "research",
+      "name": "The Winthorpe Chronicles",
+      "desc": "Library page",
+      "bot": "Secretary Sam",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/df0d64a8-7f9b-4360-adb4-bc207a0897e8",
+      "match": "ListCanvases: title 'The Winthorpe Chronicles'"
     }
   ]
 }
