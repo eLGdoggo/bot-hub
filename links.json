@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T19:08:42+11:00",
+  "updated": "2026-12-15T19:11:41+11:00",
   "groups": [
     {
       "id": "money",
@@ -162,11 +162,11 @@
     {
       "id": "quests-overview",
       "group": "travel",
-      "name": "All Quests overview (Dec 2026 – Feb 2027) v12",
+      "name": "All Quests overview (Dec 2026 – Feb 2027) v14",
       "desc": "Start here for the summer trips",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1BlGseVHsH5oggRqi3OUa9X4G13NqZ79ctQnjDR0Otrc/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1GHTWbBQz4gRwu_G9OSEZNcRTHwzrr0o-2krQ8fpCLj0/edit?usp=drivesdk",
       "match": "Drive: newest 'All Quests overview'"
     },
     {
@@ -182,11 +182,11 @@
     {
       "id": "adelaide",
       "group": "travel",
-      "name": "Adelaide Quest (v14 - Andy + Xavier, all booked)",
+      "name": "Adelaide Quest (v16 - Andy + Xavier, all booked)",
       "desc": "Adelaide trip plan",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1cqXdsTQVwZQYksNhVFjIj0DDuRm1_y88iXrhIdvkvd8/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1SQKZOIBbytdM3c0e5_BKHm_NJgCgJHBwRI1fyDn3OQY/edit?usp=drivesdk",
       "match": "Drive: newest 'Adelaide Quest'"
     },
     {
