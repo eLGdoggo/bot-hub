@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T19:11:41+11:00",
+  "updated": "2026-12-20T19:12:56+11:00",
   "groups": [
     {
       "id": "money",
@@ -162,21 +162,21 @@
     {
       "id": "quests-overview",
       "group": "travel",
-      "name": "All Quests overview (Dec 2026 – Feb 2027) v14",
+      "name": "All Quests overview (Dec 2026 – Feb 2027) v15",
       "desc": "Start here for the summer trips",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1GHTWbBQz4gRwu_G9OSEZNcRTHwzrr0o-2krQ8fpCLj0/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1CiBHvsRcIMW3YkZ1Ll1dZUB0tZTzUI1I_Oy41KGsjQ0/edit?usp=drivesdk",
       "match": "Drive: newest 'All Quests overview'"
     },
     {
       "id": "dune",
       "group": "travel",
-      "name": "Dune Odyssey Quest (Jan 2027) v21",
+      "name": "Dune Odyssey Quest (Jan 2027) v22",
       "desc": "Melbourne and the coast road trip",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/10c5mMg9kKiPKwcg9h8xFs3dkd3n7khV0LQVqfgr6sEk/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/156Ng8rPpK9fXd7jJD_6rKnzJmhIXBJ6xb6X9M-l3od4/edit?usp=drivesdk",
       "match": "Drive: newest 'Dune Odyssey Quest (Jan 2027)'"
     },
     {
@@ -296,6 +296,16 @@
       "type": "Library Page",
       "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/df0d64a8-7f9b-4360-adb4-bc207a0897e8",
       "match": "ListCanvases: title 'The Winthorpe Chronicles'"
+    },
+    {
+      "id": "nasdaq-after-past-years-and-drawdowns-th",
+      "group": "research",
+      "name": "Nasdaq after past years and drawdowns: the 2027 odds",
+      "desc": "Library page",
+      "bot": "Fin Analyst",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/dc036e1d-c7a6-4fa1-b441-8c8ce3aecae1",
+      "match": "ListCanvases: title 'Nasdaq after past years and drawdowns: the 2027 odds'"
     }
   ]
 }
