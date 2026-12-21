@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T15:25:32+11:00",
+  "updated": "2026-12-22T07:16:18+11:00",
   "groups": [
     {
       "id": "money",
@@ -306,6 +306,16 @@
       "type": "Library Page",
       "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/dc036e1d-c7a6-4fa1-b441-8c8ce3aecae1",
       "match": "ListCanvases: title 'Nasdaq after past years and drawdowns: the 2027 odds'"
+    },
+    {
+      "id": "sk-hynix-fundamentals-and-technical-outl",
+      "group": "research",
+      "name": "SK hynix: fundamentals and technical outlook",
+      "desc": "Library page",
+      "bot": "Secretary Sam",
+      "type": "Library Page",
+      "url": "https://cursor.com/canvas/store-302f702d-16c8-4664-8009-98e878e09bce/4a94c49c-a385-4119-858a-424c1012b161",
+      "match": "ListCanvases: title 'SK hynix: fundamentals and technical outlook'"
     }
   ]
 }
