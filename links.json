@@ -47,20 +47,20 @@
       "id": "fire-doc",
       "group": "money",
       "name": "FIRE 55 – December 2026 (22 Dec, HD)",
-      "desc": "Full Dec 2026 FIRE plan report (tracker first)",
+      "desc": "Full Dec 2026 FIRE plan report (tracker first, with 1.6 Budget to date)",
       "bot": "FIRE tracker",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1QLqDYppHWTr_hGYEmuNcAh98yNPslIkj4C6d5-sBgp4/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1ITAUyW5J-EvO5K1ti0fZJE-22wC9lv_Uzi377ZAHMjw/edit?usp=drivesdk",
       "match": "Drive: newest Google Doc named 'FIRE 55 –' in folder FIRE 55"
     },
     {
       "id": "fire-pdf",
       "group": "money",
       "name": "FIRE 55 – December 2026 (22 Dec, HD vector) PDF",
-      "desc": "Same report as a vector PDF (tracker first)",
+      "desc": "Same report as a vector PDF (tracker first, with 1.6 Budget to date)",
       "bot": "FIRE tracker",
       "type": "PDF",
-      "url": "https://drive.google.com/file/d/1RH15GOUVx4fQDi1oGxCN3LrNT5JOVeVu/view?usp=drivesdk",
+      "url": "https://drive.google.com/file/d/18vK33SqxsnP9bNG46FKvLyo8E5XNyh1Y/view?usp=drivesdk",
       "match": "Drive: newest PDF named 'FIRE 55 –' in folder FIRE 55"
     },
     {
