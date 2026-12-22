@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T07:16:18+11:00",
+  "updated": "Tue 22 Dec 2026 (Sydney time)",
   "groups": [
     {
       "id": "money",
@@ -46,21 +46,21 @@
     {
       "id": "fire-doc",
       "group": "money",
-      "name": "FIRE 55 – December 2026 (preliminary, 21 Dec, HD, tracker first)",
-      "desc": "Latest FIRE 55 plan vs actual report (monthly tracker now Section 1)",
+      "name": "FIRE 55 – December 2026 (22 Dec, HD)",
+      "desc": "Full Dec 2026 FIRE plan report (tracker first)",
       "bot": "FIRE tracker",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1rv0HMuVXFoFe6zhBsc9dQf7GgiFtAY5RrwzYG-1OvHU/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1QLqDYppHWTr_hGYEmuNcAh98yNPslIkj4C6d5-sBgp4/edit?usp=drivesdk",
       "match": "Drive: newest Google Doc named 'FIRE 55 –' in folder FIRE 55"
     },
     {
       "id": "fire-pdf",
       "group": "money",
-      "name": "FIRE 55 – December 2026 (preliminary, 21 Dec, HD vector, tracker first) PDF",
-      "desc": "Same report as a PDF (monthly tracker now Section 1)",
+      "name": "FIRE 55 – December 2026 (22 Dec, HD vector) PDF",
+      "desc": "Same report as a vector PDF (tracker first)",
       "bot": "FIRE tracker",
       "type": "PDF",
-      "url": "https://drive.google.com/file/d/1xZo3-sbzbhx3dyWSLyoEVIJMk6ofoFGR/view?usp=drivesdk",
+      "url": "https://drive.google.com/file/d/1RH15GOUVx4fQDi1oGxCN3LrNT5JOVeVu/view?usp=drivesdk",
       "match": "Drive: newest PDF named 'FIRE 55 –' in folder FIRE 55"
     },
     {
