@@ -1,5 +1,5 @@
 {
-  "updated": "Tue 22 Dec 2026 (Sydney time)",
+  "updated": "2026-12-23T19:12:02+11:00",
   "groups": [
     {
       "id": "money",
@@ -162,11 +162,11 @@
     {
       "id": "quests-overview",
       "group": "travel",
-      "name": "All Quests overview (Dec 2026 – Feb 2027) v15",
+      "name": "All Quests overview (Dec 2026 – Feb 2027) v16",
       "desc": "Start here for the summer trips",
       "bot": "Quest Builder",
       "type": "Doc",
-      "url": "https://docs.google.com/document/d/1CiBHvsRcIMW3YkZ1Ll1dZUB0tZTzUI1I_Oy41KGsjQ0/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1XhwX-Zg9id0-KkGZbtQ73evAFzxg_UtnRlJG1vIkQeE/edit?usp=drivesdk",
       "match": "Drive: newest 'All Quests overview'"
     },
     {
